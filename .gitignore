@@ -1,0 +1,19 @@
+# Build & test outputs
+bin/
+obj/
+*.exe
+*.pdb
+*.tmp
+*.zip
+Sample-*/
+Smoke-*/
+
+# Generated test screenshots
+*.png
+!docs/*.png
+
+# OS & editor files
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
